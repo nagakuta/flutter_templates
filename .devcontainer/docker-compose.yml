@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  flutter_templates:
+    init: true
+    build:
+      context: ../
+      dockerfile: .devcontainer/flutter_templates/Dockerfile
+    working_dir: /workspace
+    volumes:
+      - ../:/workspace:cached
+      # Dart
+      - /workspace/.dart_tool
+      # Mason
+      - /workspace/.mason
+      # IDE
+      - /workspace/.idea
+      - /workspace/.atom
+      - /workspace/.svn
+    command: sleep infinity
