@@ -1,1 +1,1 @@
-rootProject.name = '{{name.snakeCase()}}'
+rootProject.name = "{{name.snakeCase()}}"
