@@ -1,5 +1,5 @@
 # Base image
-FROM dart:3.9-sdk
+FROM dart:3.10-sdk
 
 # Maintainer
 LABEL maintainer="nagakuta <nagakuta0314+github@gmail.com>"
